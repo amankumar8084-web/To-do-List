@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+  <button id="theme-toggle" class="btn">☀️ Light Mode</button>
+
+  <div class="container">
+    <header class="header">
+      <div class="app-icon">
+        <span class="icon-target icon-lg"></span>
+      </div>
+      <h1 class="app-title">To Do List</h1>
+      <p class="app-subtitle">Transform your productivity with style</p>
+    </header>
+
+    <div class="stats-grid">
+      <div class="glass-card stat-card">
+        <div class="stat-header">
+          <div class="stat-icon blue">
+            <span class="icon-calendar"></span>
+          </div>
+          <div style="text-align: right;">
+            <div class="stat-value" id="total-count">0</div>
+            <div class="stat-label blue">Total Tasks</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card stat-card">
+        <div class="stat-header">
+          <div class="stat-icon green">
+            <span class="icon-check"></span>
+          </div>
+          <div style="text-align: right;">
+            <div class="stat-value" id="completed-count">0</div>
+            <div class="stat-label green">Completed</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card stat-card">
+        <div class="stat-header">
+          <div class="stat-icon orange">
+            <span class="icon-zap"></span>
+          </div>
+          <div style="text-align: right;">
+            <div class="stat-value" id="progress-percentage">0%</div>
+            <div class="stat-label orange">Progress</div>
+          </div>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass-card add-task-section">
+      <div class="input-group">
+        <input type="text" id="task-input" class="task-input" placeholder="What needs to be done today?" autocomplete="off">
+        <button class="add-btn" id="add-task-btn">
+          <span class="icon-plus"></span>
+          Add Task
+        </button>
+      </div>
+    </div>
+
+    <div class="glass-card task-list">
+      <div class="tasks-container" id="tasks-container">
+        <div class="empty-state" id="empty-state">
+          <div class="empty-icon">
+            <span class="icon-target icon-xl" style="color: white;"></span>
+          </div>
+          <h3 class="empty-title">Ready to conquer your day?</h3>
+          <p class="empty-text">Add your first task above and start your productivity journey!</p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-badge">
+        <span class="icon-zap" style="color: #fbbf24;"></span>
+        <span>Every completed task is a step towards your goals! 🚀</span>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
